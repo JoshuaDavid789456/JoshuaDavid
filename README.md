@@ -1,2 +1,2 @@
 # JoshuaDavid
-Este es una repositorio de practica
+Este es un repositorio de practica
